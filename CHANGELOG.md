@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.91.8-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Removed
+- Remove obsolete guards and fallbacks.
+
 ## [0.91.7] - 2026-12-28
 ### Changed
 - Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features. [#56052]
@@ -1826,6 +1833,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated package dependencies.
 - Update package.json metadata.
 
+[0.91.8-alpha]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.7...v0.91.8-alpha
 [0.91.7]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.6...v0.91.7
 [0.91.6]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.5...v0.91.6
 [0.91.5]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.4...v0.91.5
