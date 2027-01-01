@@ -15,6 +15,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Prevent PHP errors by limiting direct access to files.
+
 ## [0.91.7] - 2026-12-28
 ### Changed
 - Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features. [#56052]
